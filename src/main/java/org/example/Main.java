@@ -6,5 +6,6 @@ public class Main {
         System.out.println("what a fuck ");
         System.out.println("what a fuck ");
         System.out.println("what a fuck ");
+        System.out.println("what a fuck ");
     }
 }
